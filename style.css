@@ -1,0 +1,22 @@
+:root{--bg:#0d0d0e;--s:#19191b;--l:#303034;--t:#f1efea;--m:#9b9992;--a:#f2a900;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--t);font:16px/1.45 system-ui,Roboto,sans-serif;padding:env(safe-area-inset-top) 0 calc(130px + env(safe-area-inset-bottom))}
+main{max-width:520px;margin:auto;padding:14px}
+h1{font-size:30px;line-height:1.15;font-weight:800;font-stretch:condensed}h2{font-size:18px;margin:22px 0 8px}h3{font-size:17px}
+p,small{color:var(--m)}
+section{border-top:1px solid var(--l);padding:14px 0}
+button,input,select,textarea,.btn{font:inherit;color:var(--t);background:var(--s);border:1px solid var(--l);border-radius:8px;min-height:44px;padding:8px 12px;max-width:100%}
+input,textarea,select{width:100%}input[type=checkbox]{width:22px;min-height:22px;vertical-align:middle}
+.go{background:var(--a);border-color:var(--a);color:#111;font-weight:700}.big{width:100%;min-height:56px;font-size:19px;margin:12px 0}
+.row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.set{display:grid;grid-template-columns:24px 1fr 1fr 44px;gap:6px;align-items:center;margin-top:6px}
+.set input{font-size:20px;text-align:center}
+.done h3::after{content:" ✓";color:var(--a)}.skip{opacity:.55}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:12px;margin-top:8px}
+.week i,.heat i{display:block;height:26px;border-radius:4px;background:var(--s);border:1px solid var(--l)}
+.week i.on,.heat i.on,.bar b{background:var(--a)}.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.bar{display:grid;grid-template-columns:90px 1fr 30px;gap:8px;align-items:center;margin:5px 0}.bar b{display:block;height:12px;border-radius:3px}
+svg{width:100%;background:var(--s);border-radius:8px}svg text{fill:var(--m);font-size:11px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--s);padding-bottom:env(safe-area-inset-bottom);border-top:1px solid var(--l)}
+nav button{flex:1;border:0;border-radius:0;min-height:60px;font-size:13px;padding:0;color:var(--m)}nav button.on{color:var(--a);font-weight:700}
+#timer{position:fixed;bottom:calc(61px + env(safe-area-inset-bottom));left:0;right:0;background:var(--a);color:#111;text-align:center;padding:14px;font-size:22px;font-weight:800}
